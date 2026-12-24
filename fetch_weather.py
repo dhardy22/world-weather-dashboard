@@ -17,6 +17,11 @@ FORECAST_URL = "https://api.open-meteo.com/v1/forecast"
 CITIES_FILE = "data/cities.csv"
 RAW_FILE = "data/raw_weather.csv"
 BATCH_SIZE = 100  # how many cities to ask about in one request
+MAX_ATTEMPTS = 3   # how many times to try each request before giving up
+
+# One Session keeps the connection to Open-Meteo open between requests,
+# so each batch doesn't have to set up a new secure connection
+session = requests.Session()
 
 
 def get_batch(batch):
@@ -31,8 +36,18 @@ def get_batch(batch):
         "temperature_unit": "fahrenheit",  # the default is °C
         "timezone": "auto",                # report each city's time in its own local time zone
     }
-    response = requests.get(FORECAST_URL, params=params, timeout=60)
-    response.raise_for_status()  # stop with an error if the request failed
+    # Retry pattern (same idea as the old scraper): try up to 3 times, waiting longer each time.
+    # GitHub's servers sometimes can't connect to Open-Meteo on the first try.
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        try:
+            response = session.get(FORECAST_URL, params=params, timeout=60)
+            response.raise_for_status()  # treat an error reply as a failed attempt too
+            break
+        except requests.exceptions.RequestException as e:
+            print(f"  Attempt {attempt} failed: {type(e).__name__}")
+            if attempt == MAX_ATTEMPTS:
+                raise  # give up and stop the script with the error
+            sleep(30 * attempt)  # wait 30 s, then 60 s
     data = response.json()
     # With several cities the API returns a list (one item per city);
     # with one city it returns a single dict, so wrap that in a list
