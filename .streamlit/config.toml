@@ -1,0 +1,7 @@
+# Dashboard theme
+[theme]
+base = "light"
+primaryColor = "#e8702a"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f1ec"
+textColor = "#1f2937"

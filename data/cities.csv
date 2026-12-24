@@ -1,0 +1,610 @@
+city,continent,country,latitude,longitude,timezone
+Abidjan,africa,Ivory Coast,5.35444,-4.00167,Africa/Abidjan
+Accra,africa,Ghana,5.55602,-0.1969,Africa/Accra
+Addis Ababa,africa,Ethiopia,9.02497,38.74689,Africa/Addis_Ababa
+Algiers,africa,Algeria,36.73225,3.08746,Africa/Algiers
+Antananarivo,africa,Madagascar,-18.91368,47.53613,Indian/Antananarivo
+Asmara,africa,Eritrea,15.33805,38.93184,Africa/Asmara
+Bamako,africa,Mali,12.60915,-7.97522,Africa/Bamako
+Bangui,africa,Central African Republic,4.36122,18.55496,Africa/Bangui
+Banjul,africa,The Gambia,13.45274,-16.57803,Africa/Banjul
+Bissau,africa,Guinea-Bissau,11.86357,-15.59767,Africa/Bissau
+Brazzaville,africa,Congo Republic,-4.26613,15.28318,Africa/Brazzaville
+Bujumbura,africa,Burundi,-3.38193,29.36142,Africa/Bujumbura
+Cairo,africa,Egypt,30.06263,31.24967,Africa/Cairo
+Cape Town,africa,South Africa,-33.92584,18.42322,Africa/Johannesburg
+Casablanca,africa,Morocco,33.58831,-7.61138,Africa/Casablanca
+Conakry,africa,Guinea,9.53795,-13.67729,Africa/Conakry
+Dakar,africa,Senegal,14.6937,-17.44406,Africa/Dakar
+Dar es Salaam,africa,Tanzania,-6.82349,39.26951,Africa/Dar_es_Salaam
+Djibouti,africa,Djibouti,11.58901,43.14503,Africa/Djibouti
+Dodoma,africa,Tanzania,-6.17221,35.73947,Africa/Dar_es_Salaam
+El Aaiún,africa,Western Sahara,27.1418,-13.18797,Africa/El_Aaiun
+Freetown,africa,Sierra Leone,8.48714,-13.2356,Africa/Freetown
+Gaborone,africa,Botswana,-24.65451,25.90859,Africa/Gaborone
+Gitega,africa,Burundi,-3.42708,29.92463,Africa/Bujumbura
+Harare,africa,Zimbabwe,-17.82772,31.05337,Africa/Harare
+Jamestown,africa,,-15.92488,-5.71816,Atlantic/St_Helena
+Johannesburg,africa,South Africa,-26.20227,28.04363,Africa/Johannesburg
+Juba,africa,South Sudan,4.85165,31.58247,Africa/Juba
+Kampala,africa,Uganda,0.31628,32.58219,Africa/Kampala
+Khartoum,africa,Sudan,15.55177,32.53241,Africa/Khartoum
+Kigali,africa,Rwanda,-1.94995,30.05885,Africa/Kigali
+Kinshasa,africa,Democratic Republic of Congo,-4.32758,15.31357,Africa/Kinshasa
+Lagos,africa,Nigeria,6.45407,3.39467,Africa/Lagos
+Libreville,africa,Gabon,0.39241,9.45356,Africa/Libreville
+Lilongwe,africa,Malawi,-13.96692,33.78725,Africa/Blantyre
+Lomé,africa,Togo,6.12874,1.22154,Africa/Lome
+Luanda,africa,Angola,-8.83682,13.23432,Africa/Luanda
+Lubumbashi,africa,Democratic Republic of Congo,-11.66089,27.47938,Africa/Lubumbashi
+Lusaka,africa,Zambia,-15.40669,28.28713,Africa/Lusaka
+Malabo,africa,Equatorial Guinea,3.75578,8.78166,Africa/Malabo
+Maputo,africa,Mozambique,-25.96553,32.58322,Africa/Maputo
+Marion Island (Prince Edward Islands),africa,South Africa,-46.90337,37.75452,Africa/Johannesburg
+Maseru,africa,Lesotho,-29.31667,27.48333,Africa/Maseru
+Mbabane,africa,Eswatini,-26.31667,31.13333,Africa/Mbabane
+Mogadishu,africa,Somalia,2.03711,45.34375,Africa/Mogadishu
+Monrovia,africa,Liberia,6.30054,-10.7969,Africa/Monrovia
+Moroni,africa,Comoros,-11.70216,43.25506,Indian/Comoro
+N'Djamena,africa,Chad,12.10672,15.0444,Africa/Ndjamena
+Nairobi,africa,Kenya,-1.28333,36.81667,Africa/Nairobi
+Niamey,africa,Niger,13.51366,2.1098,Africa/Niamey
+Nouakchott,africa,Mauritania,18.08581,-15.9785,Africa/Nouakchott
+Ouagadougou,africa,Burkina Faso,12.36566,-1.53388,Africa/Ouagadougou
+Port Louis,africa,Mauritius,-20.16194,57.49889,Indian/Mauritius
+Porto Novo,africa,Benin,6.49646,2.60359,Africa/Porto-Novo
+Praia,africa,Cabo Verde,14.93152,-23.51254,Atlantic/Cape_Verde
+Pretoria,africa,South Africa,-25.74486,28.18783,Africa/Johannesburg
+Rabat,africa,Morocco,34.01325,-6.83255,Africa/Casablanca
+Saint-Denis,africa,,-20.88231,55.4504,Indian/Reunion
+São Tomé,africa,São Tomé and Príncipe,0.33756,6.7299,Africa/Sao_Tome
+Timbuktu,africa,Mali,16.77348,-3.00742,Africa/Bamako
+Tunis,africa,Tunisia,36.81897,10.16579,Africa/Tunis
+Victoria,africa,Seychelles,-4.62001,55.45501,Indian/Mahe
+Windhoek,africa,Namibia,-22.55941,17.08323,Africa/Windhoek
+Yamoussoukro,africa,Ivory Coast,6.82055,-5.27674,Africa/Abidjan
+Yaoundé,africa,Cameroon,3.86667,11.51667,Africa/Douala
+Abu Dhabi,asia,United Arab Emirates,24.45118,54.39696,Asia/Dubai
+Aden,asia,Yemen,12.77957,45.03852,Asia/Aden
+Agra,asia,India,27.18333,78.01667,Asia/Kolkata
+Ahmedgarh,asia,India,30.67731,75.82633,Asia/Kolkata
+Almaty,asia,Kazakhstan,43.25249,76.9115,Asia/Almaty
+Amman,asia,Jordan,31.95522,35.94503,Asia/Amman
+Anadyr,asia,Russia,64.73424,177.5103,Asia/Anadyr
+Ankara,asia,Türkiye,39.91987,32.85427,Europe/Istanbul
+Aqtobe,asia,Kazakhstan,50.27969,57.20718,Asia/Aqtobe
+Ashgabat,asia,Turkmenistan,37.95,58.38333,Asia/Ashgabat
+Astana,asia,Kazakhstan,51.1801,71.44598,Asia/Almaty
+Baku,asia,Azerbaijan,40.37767,49.89201,Asia/Baku
+Balikpapan,asia,Indonesia,-1.26753,116.82887,Asia/Makassar
+Bandar Seri Begawan,asia,Brunei,4.89035,114.94006,Asia/Brunei
+Bandung,asia,Indonesia,-6.92222,107.60694,Asia/Jakarta
+Bangkok,asia,Thailand,13.75398,100.50144,Asia/Bangkok
+Beijing,asia,China,39.9075,116.39723,Asia/Shanghai
+Beirut,asia,Lebanon,33.89332,35.50157,Asia/Beirut
+Bengaluru,asia,India,12.97194,77.59369,Asia/Kolkata
+Bhubaneshwar,asia,India,20.27241,85.83385,Asia/Kolkata
+Bishkek,asia,Kyrgyzstan,42.87,74.59,Asia/Bishkek
+Chelyabinsk,asia,Russia,55.1611,61.42877,Asia/Yekaterinburg
+Chennai,asia,India,13.08784,80.27847,Asia/Kolkata
+Chita,asia,Russia,52.04311,113.49171,Asia/Chita
+Chongqing,asia,China,29.56026,106.55771,Asia/Shanghai
+Colombo,asia,Sri Lanka,6.93548,79.84868,Asia/Colombo
+Damascus,asia,Syria,33.5102,36.29128,Asia/Damascus
+Delhi,asia,India,28.65195,77.23149,Asia/Kolkata
+Denpasar,asia,Indonesia,-8.65,115.21667,Asia/Makassar
+Dhaka,asia,Bangladesh,23.7104,90.40744,Asia/Dhaka
+Dili,asia,Timor-Leste,-8.55861,125.57361,Asia/Dili
+Doha,asia,Qatar,25.28545,51.53096,Asia/Qatar
+Dubai,asia,United Arab Emirates,25.07725,55.30927,Asia/Dubai
+Dushanbe,asia,Tajikistan,38.53575,68.77905,Asia/Dushanbe
+Hanoi,asia,Vietnam,21.0245,105.84117,Asia/Bangkok
+Ho Chi Minh,asia,Vietnam,10.82302,106.62965,Asia/Ho_Chi_Minh
+Hong Kong,asia,,22.27832,114.17469,Asia/Hong_Kong
+Hovd,asia,Mongolia,48.00556,91.64194,Asia/Hovd
+Indore,asia,India,22.71792,75.8333,Asia/Kolkata
+Irkutsk,asia,Russia,52.29566,104.29076,Asia/Irkutsk
+Islamabad,asia,Pakistan,33.72148,73.04329,Asia/Karachi
+Istanbul,asia,Türkiye,41.01384,28.94966,Europe/Istanbul
+Jakarta,asia,Indonesia,-6.21462,106.84513,Asia/Jakarta
+Jayapura,asia,Indonesia,-2.53371,140.71812,Asia/Jayapura
+Jerusalem,asia,Israel,31.76904,35.21633,Asia/Jerusalem
+Kabul,asia,Afghanistan,34.52813,69.17233,Asia/Kabul
+Karachi,asia,Pakistan,24.8608,67.0104,Asia/Karachi
+Kathmandu,asia,Nepal,27.70169,85.3206,Asia/Kathmandu
+Khatanga,asia,Russia,71.98002,102.47111,Asia/Krasnoyarsk
+Kobe,asia,Japan,34.6913,135.183,Asia/Tokyo
+Kolkata,asia,India,22.56263,88.36304,Asia/Kolkata
+Komsomolsk-on-Amur,asia,Russia,50.55034,137.00995,Asia/Vladivostok
+Krasnoyarsk,asia,Russia,56.03742,92.93136,Asia/Krasnoyarsk
+Kuala Lumpur,asia,Malaysia,3.1412,101.68653,Asia/Kuala_Lumpur
+Kuwait City,asia,Kuwait,29.367,47.97429,Asia/Kuwait
+Kyoto,asia,Japan,35.02107,135.75385,Asia/Tokyo
+Lahore,asia,Pakistan,31.558,74.35071,Asia/Karachi
+Lhasa,asia,China,29.65,91.1,Asia/Shanghai
+Ludhiana,asia,India,30.91204,75.85379,Asia/Kolkata
+Madurai,asia,India,9.919,78.11953,Asia/Kolkata
+Magadan,asia,Russia,59.56274,150.80211,Asia/Magadan
+Makassar,asia,Indonesia,-5.14861,119.43194,Asia/Makassar
+Makkah,asia,Saudi Arabia,21.42664,39.82563,Asia/Riyadh
+Manado,asia,Indonesia,1.48218,124.84892,Asia/Makassar
+Manama,asia,Bahrain,26.22787,50.58565,Asia/Bahrain
+Manila,asia,Philippines,14.6042,120.9822,Asia/Manila
+Manokwari,asia,Indonesia,-0.86291,134.06403,Asia/Jayapura
+Medina,asia,Saudi Arabia,24.46861,39.61417,Asia/Riyadh
+Mumbai,asia,India,19.07283,72.88261,Asia/Kolkata
+Muscat,asia,Oman,23.58413,58.40778,Asia/Muscat
+Nagoya,asia,Japan,35.18147,136.9064,Asia/Tokyo
+Naypyidaw,asia,Myanmar,19.73661,96.20719,Asia/Yangon
+New Delhi,asia,India,28.62137,77.2148,Asia/Kolkata
+Nicosia,asia,Cyprus,35.17284,33.35397,Asia/Nicosia
+Norilsk,asia,Russia,69.3535,88.2027,Asia/Krasnoyarsk
+Novosibirsk,asia,Russia,55.02259,82.93175,Asia/Novosibirsk
+Nusantara,asia,Indonesia,-0.97306,116.70861,Asia/Makassar
+Omsk,asia,Russia,54.99244,73.36859,Asia/Omsk
+Oral,asia,Kazakhstan,51.24601,51.42558,Asia/Oral
+Osaka,asia,Japan,34.69379,135.50107,Asia/Tokyo
+Patna,asia,India,25.59408,85.13563,Asia/Kolkata
+Perm,asia,Russia,58.01046,56.25017,Asia/Yekaterinburg
+Petropavlovsk-Kamchatsky,asia,Russia,53.06393,158.6275,Asia/Kamchatka
+Pevek,asia,Russia,69.70279,170.30708,Asia/Anadyr
+Phnom Penh,asia,Cambodia,11.56245,104.91601,Asia/Phnom_Penh
+Pontianak,asia,Indonesia,-0.03194,109.325,Asia/Pontianak
+Port-aux-Francais,asia,,-49.34916,70.21937,Indian/Kerguelen
+Pune,asia,India,18.51957,73.85535,Asia/Kolkata
+Pyongyang,asia,North Korea,39.03385,125.75432,Asia/Pyongyang
+Riyadh,asia,Saudi Arabia,24.68773,46.72185,Asia/Riyadh
+Sapporo,asia,Japan,43.06667,141.35,Asia/Tokyo
+Seoul,asia,South Korea,37.566,126.9784,Asia/Seoul
+Shanghai,asia,China,31.22222,121.45806,Asia/Shanghai
+Shenzhen,asia,China,22.54554,114.0683,Asia/Shanghai
+Singapore,asia,Singapore,1.28967,103.85007,Asia/Singapore
+Srednekolymsk,asia,Russia,67.45588,153.704,Asia/Magadan
+Sri Jayawardenepura Kotte,asia,Sri Lanka,6.88297,79.90708,Asia/Colombo
+Surabaya,asia,Indonesia,-7.24917,112.75083,Asia/Jakarta
+Surat,asia,India,21.19594,72.83023,Asia/Kolkata
+Suzhou,asia,China,31.30408,120.59538,Asia/Shanghai
+Taipei,asia,Taiwan,25.05306,121.52639,Asia/Taipei
+Tashkent,asia,Uzbekistan,41.26465,69.21627,Asia/Tashkent
+Tbilisi,asia,Georgia,41.69143,44.83412,Asia/Tbilisi
+Tel Aviv,asia,Israel,32.08088,34.78057,Asia/Jerusalem
+Thimphu,asia,Bhutan,27.46609,89.64191,Asia/Thimphu
+Thiruvananthapuram,asia,India,8.4855,76.94924,Asia/Kolkata
+Tiksi,asia,Russia,71.69075,128.86523,Asia/Yakutsk
+Tokyo,asia,Japan,35.6895,139.69171,Asia/Tokyo
+Ufa,asia,Russia,54.74306,55.96779,Asia/Yekaterinburg
+Ulaanbaatar,asia,Mongolia,47.90771,106.88324,Asia/Ulaanbaatar
+Ürümqi,asia,China,43.80096,87.60046,Asia/Urumqi
+Varanasi,asia,India,25.31668,83.01041,Asia/Kolkata
+Verkhoyansk,asia,Russia,67.55387,133.38976,Asia/Vladivostok
+Vientiane,asia,Laos,17.96667,102.6,Asia/Vientiane
+Vladivostok,asia,Russia,43.10562,131.87354,Asia/Vladivostok
+Yakutsk,asia,Russia,62.03114,129.72289,Asia/Yakutsk
+Yangon,asia,Myanmar,16.80528,96.15611,Asia/Yangon
+Yekaterinburg,asia,Russia,56.85733,60.61529,Asia/Yekaterinburg
+Yerevan,asia,Armenia,40.17765,44.5126,Asia/Yerevan
+Yokohama,asia,Japan,35.43333,139.65,Asia/Tokyo
+Yuzhno-Sakhalinsk,asia,Russia,46.9543,142.7356,Asia/Sakhalin
+Adamstown,australasia,,-25.06597,-130.10147,Pacific/Pitcairn
+Adelaide,australasia,Australia,-34.92866,138.59863,Australia/Adelaide
+Alice Springs,australasia,Australia,-23.69748,133.88362,Australia/Darwin
+Alofi,australasia,,-19.05294,-169.91957,Pacific/Niue
+Apia,australasia,Samoa,-13.83333,-171.76666,Pacific/Apia
+Arawa,australasia,Papua New Guinea,-6.22977,155.56598,Pacific/Bougainville
+Atafu,australasia,,-8.53464,-172.51947,Pacific/Fakaofo
+Auckland,australasia,New Zealand,-36.84853,174.76349,Pacific/Auckland
+Baker Island,australasia,U.S. Minor Outlying Islands,0.1936,-176.4769,Etc/GMT+12
+Bantam,australasia,Cocos (Keeling) Islands,-12.11645,96.89497,Indian/Cocos
+Bowral,australasia,Australia,-34.4775,150.4204,Australia/Sydney
+Brisbane,australasia,Australia,-27.46794,153.02809,Australia/Brisbane
+Buka,australasia,Papua New Guinea,-5.43261,154.67097,Pacific/Bougainville
+Cairns,australasia,Australia,-16.92366,145.76613,Australia/Brisbane
+Canberra,australasia,Australia,-35.28346,149.12807,Australia/Sydney
+Chatham Islands,australasia,New Zealand,-44.0,-176.58333,Pacific/Chatham
+Christchurch,australasia,New Zealand,-43.53333,172.63333,Pacific/Auckland
+Colonia,australasia,,9.51638,138.12167,Pacific/Chuuk
+Darwin,australasia,Australia,-12.46113,130.84184,Australia/Darwin
+Eucla,australasia,Australia,-31.67694,128.88834,Australia/Eucla
+Fakaofo,australasia,Tokelau,-9.3803,-171.2188,Pacific/Fakaofo
+Funafuti,australasia,Tuvalu,-8.52425,179.19417,Pacific/Funafuti
+Gambier Islands,australasia,French Polynesia,-23.12322,-134.96858,Pacific/Gambier
+Gizo,australasia,Solomon Islands,-8.10303,156.84186,Pacific/Guadalcanal
+Hobart,australasia,Australia,-42.87936,147.3294,Australia/Hobart
+Honiara,australasia,Solomon Islands,-9.43333,159.95,Pacific/Guadalcanal
+Howland Island,australasia,,0.8133,-176.61801,Pacific/Midway
+Johnston Atoll,australasia,U.S. Minor Outlying Islands,16.7295,-169.5336,Pacific/Honolulu
+Kanton Island,australasia,Kiribati,-2.8108,-171.6756,Pacific/Kanton
+Kiama,australasia,Australia,-34.66828,150.85219,Australia/Sydney
+Kingston,australasia,,-29.05459,167.96628,Pacific/Norfolk
+Kiritimati,australasia,Kiribati,1.8721,-157.4278,Pacific/Kiritimati
+Kolonia,australasia,,6.964,158.2062,Pacific/Pohnpei
+Koror,australasia,,7.33978,134.47327,Pacific/Palau
+Kwajalein,australasia,,8.71959,167.73445,Pacific/Kwajalein
+Labasa,australasia,Fiji,-16.4332,179.36452,Pacific/Fiji
+Lae,australasia,Papua New Guinea,-6.72333,146.99611,Pacific/Port_Moresby
+Lautoka,australasia,Fiji,-17.61686,177.45049,Pacific/Fiji
+Levuka,australasia,Fiji,-18.06667,179.31667,Pacific/Fiji
+Lord Howe Island,australasia,Australia,-31.53103,159.0683,Australia/Lord_Howe
+Luganville,australasia,Vanuatu,-15.51989,167.16235,Pacific/Efate
+Majuro,australasia,,7.08971,171.38026,Pacific/Majuro
+Mata-Utu,australasia,,-13.28163,-176.17453,Pacific/Wallis
+Melbourne,australasia,Australia,-37.814,144.96332,Australia/Melbourne
+Melekeok,australasia,,7.49567,134.6367,Pacific/Palau
+Midway Atoll,australasia,U.S. Minor Outlying Islands,28.2072,-177.3735,Pacific/Midway
+Mount Hagen,australasia,Papua New Guinea,-5.85746,144.23058,Pacific/Port_Moresby
+Nadi,australasia,Fiji,-17.80309,177.41617,Pacific/Fiji
+Neiafu,australasia,Tonga,-18.65144,-173.98354,Pacific/Tongatapu
+Ngerulmud,australasia,,7.50077,134.6238,Pacific/Palau
+Noumea,australasia,,-22.27407,166.44884,Pacific/Noumea
+Nuku'alofa,australasia,Tonga,-21.13683,-175.20114,Pacific/Tongatapu
+Pago Pago,australasia,,-14.27806,-170.7025,Pacific/Pago_Pago
+Palikir,australasia,,6.92477,158.16109,Pacific/Pohnpei
+Palmerston North,australasia,New Zealand,-40.35636,175.61113,Pacific/Auckland
+Pangai,australasia,Tonga,-19.81468,-174.35423,Pacific/Tongatapu
+Papeete,australasia,,-17.5347,-149.56844,Pacific/Tahiti
+Perth,australasia,Australia,-31.95224,115.8614,Australia/Perth
+Port Moresby,australasia,Papua New Guinea,-9.47723,147.1509,Pacific/Port_Moresby
+Port Vila,australasia,Vanuatu,-17.73648,168.31366,Pacific/Efate
+Rabaul,australasia,Papua New Guinea,-4.20037,152.16296,Pacific/Port_Moresby
+Rarotonga,australasia,,-21.23509,-159.78035,Pacific/Rarotonga
+Rawaki,australasia,Kiribati,-3.7214,-170.7128,Pacific/Kanton
+Salelologa (Savai'i),australasia,Samoa,-13.72766,-172.21024,Pacific/Apia
+Suva,australasia,Fiji,-18.13683,178.42531,Pacific/Fiji
+Sydney,australasia,Australia,-33.86785,151.20732,Australia/Sydney
+Tabiteuea,australasia,Kiribati,1.41928,173.10703,Pacific/Tarawa
+Taiohae,australasia,,-8.91093,-140.09972,Pacific/Marquesas
+Tarawa,australasia,Kiribati,1.3278,172.97696,Pacific/Tarawa
+Tauranga,australasia,New Zealand,-37.68611,176.16667,Pacific/Auckland
+Tennant Creek,australasia,Australia,-19.6497,134.19147,Australia/Darwin
+Traralgon,australasia,Australia,-38.19528,146.5415,Australia/Melbourne
+Vaitape (Bora Bora),australasia,French Polynesia,-16.50741,-151.74913,Pacific/Tahiti
+Wellington,australasia,New Zealand,-41.28664,174.77557,Pacific/Auckland
+Weno,australasia,,7.44648,151.84135,Pacific/Chuuk
+Wollongong,australasia,Australia,-34.424,150.89345,Australia/Sydney
+Yaren,australasia,Republic of Naoero,-0.55085,166.9252,Pacific/Nauru
+Amsterdam,europe,The Netherlands,52.37403,4.88969,Europe/Amsterdam
+Andorra La Vella,europe,Andorra,42.50779,1.52109,Europe/Andorra
+Athens,europe,Greece,37.98376,23.72784,Europe/Athens
+Barcelona,europe,Spain,41.38879,2.15899,Europe/Madrid
+Belfast,europe,United Kingdom,54.59682,-5.92541,Europe/London
+Belgrade,europe,Serbia,44.80401,20.46513,Europe/Belgrade
+Belushya Guba,europe,Russia,71.54048,52.33338,Europe/Moscow
+Berlin,europe,Germany,52.52437,13.41053,Europe/Berlin
+Bern,europe,Switzerland,46.94809,7.44744,Europe/Zurich
+Bratislava,europe,Slovakia,48.14816,17.10674,Europe/Bratislava
+Brussels,europe,Belgium,50.85045,4.34878,Europe/Brussels
+Bucharest,europe,Romania,44.43225,26.10626,Europe/Bucharest
+Budapest,europe,Hungary,47.49835,19.04045,Europe/Budapest
+Cardiff,europe,United Kingdom,51.48,-3.18,Europe/London
+Chișinău,europe,Moldova,47.00902,28.85938,Europe/Chisinau
+Copenhagen,europe,Denmark,55.67594,12.56553,Europe/Copenhagen
+Dnipro,europe,Ukraine,48.46664,35.04066,Europe/Kyiv
+Douglas,europe,,54.15,-4.48333,Europe/Isle_of_Man
+Dublin,europe,Ireland,53.33306,-6.24889,Europe/Dublin
+Edinburgh,europe,United Kingdom,55.95206,-3.19648,Europe/London
+Frankfurt,europe,Germany,50.11552,8.68417,Europe/Berlin
+Geneva,europe,Switzerland,46.20222,6.14569,Europe/Zurich
+Gibraltar,europe,,36.14474,-5.35257,Europe/Gibraltar
+Glasgow,europe,United Kingdom,55.86515,-4.25763,Europe/London
+Helsinki,europe,Finland,60.16952,24.93545,Europe/Helsinki
+Izhevsk,europe,Russia,56.85225,53.19862,Europe/Samara
+Kaliningrad,europe,Russia,54.70639,20.51102,Europe/Kaliningrad
+Kazan,europe,Russia,55.78874,49.12214,Europe/Moscow
+Kemi,europe,Finland,65.73641,24.56371,Europe/Helsinki
+Kyiv,europe,Ukraine,50.45466,30.5238,Europe/Kyiv
+Lisbon,europe,Portugal,38.72509,-9.1498,Europe/Lisbon
+Ljubljana,europe,Slovenia,46.05108,14.50513,Europe/Ljubljana
+London,europe,United Kingdom,51.50853,-0.12574,Europe/London
+Longyearbyen,europe,Svalbard,78.22334,15.64689,Arctic/Longyearbyen
+Luxembourg,europe,Luxembourg,49.75,6.16667,Europe/Luxembourg
+Madrid,europe,Spain,40.4165,-3.70256,Europe/Madrid
+Milan,europe,Italy,45.46427,9.18951,Europe/Rome
+Minsk,europe,Belarus,53.90019,27.56653,Europe/Minsk
+Monaco,europe,Monaco,43.73718,7.42145,Europe/Monaco
+Moscow,europe,Russia,55.75204,37.61781,Europe/Moscow
+Murmansk,europe,Russia,68.96778,33.09922,Europe/Moscow
+Novgorod,europe,Russia,58.52131,31.27104,Europe/Moscow
+Oslo,europe,Norway,59.91273,10.74609,Europe/Oslo
+Palma,europe,Spain,39.56939,2.65024,Europe/Madrid
+Paris,europe,France,48.85341,2.3488,Europe/Paris
+Podgorica,europe,Montenegro,42.44124,19.26309,Europe/Podgorica
+Ponta Delgada,europe,Portugal,37.73952,-25.66874,Atlantic/Azores
+Prague,europe,Czechia,50.08804,14.42076,Europe/Prague
+Pristina,europe,Kosovo,42.67272,21.16688,Europe/Belgrade
+Reykjavik,europe,Iceland,64.13548,-21.89541,Atlantic/Reykjavik
+Riga,europe,Latvia,56.946,24.10589,Europe/Riga
+Rome,europe,Italy,41.89193,12.51133,Europe/Rome
+Rovaniemi,europe,Finland,66.49897,25.68867,Europe/Helsinki
+Saint Petersburg,europe,Russia,59.93863,30.31413,Europe/Moscow
+Samara,europe,Russia,53.20767,50.13553,Europe/Samara
+San Marino,europe,San Marino,43.93667,12.44639,Europe/San_Marino
+Sarajevo,europe,Bosnia and Herzegovina,43.84864,18.35644,Europe/Sarajevo
+Skopje,europe,North Macedonia,41.99646,21.43141,Europe/Skopje
+Sofia,europe,Bulgaria,42.69751,23.32415,Europe/Sofia
+Stockholm,europe,Sweden,59.32938,18.06871,Europe/Stockholm
+Tallinn,europe,Estonia,59.43696,24.75353,Europe/Tallinn
+Tirana,europe,Albania,41.32744,19.81866,Europe/Tirane
+Tórshavn,europe,,62.00973,-6.77164,Atlantic/Faroe
+Tromsø,europe,Norway,69.6489,18.95508,Europe/Oslo
+Vaduz,europe,Liechtenstein,47.14151,9.52154,Europe/Vaduz
+Valletta,europe,Malta,35.89968,14.5148,Europe/Malta
+Vatican City,europe,Vatican City,41.90268,12.45414,Europe/Vatican
+Vienna,europe,Austria,48.20849,16.37208,Europe/Vienna
+Vilnius,europe,Lithuania,54.68916,25.2798,Europe/Vilnius
+Warsaw,europe,Poland,52.22977,21.01178,Europe/Warsaw
+Zagreb,europe,Croatia,45.81444,15.97798,Europe/Zagreb
+Zürich,europe,Switzerland,47.36667,8.55,Europe/Zurich
+Acapulco,namerica,Mexico,16.84942,-99.90891,America/Mexico_City
+Adak,namerica,United States,51.87395,-176.63402,America/Adak
+Aguascalientes,namerica,Mexico,21.88262,-102.2843,America/Mexico_City
+Albuquerque,namerica,United States,35.08449,-106.65114,America/Denver
+Alert,namerica,Canada,82.50169,-62.34735,America/Toronto
+Anchorage,namerica,United States,61.21806,-149.90028,America/Anchorage
+Atlanta,namerica,United States,33.749,-84.38798,America/New_York
+Augusta,namerica,United States,44.31062,-69.77949,America/New_York
+Austin,namerica,United States,30.26715,-97.74306,America/Chicago
+Baker Lake,namerica,Canada,64.32009,-96.02123,America/Rankin_Inlet
+Baltimore,namerica,United States,39.29038,-76.61219,America/New_York
+Basse-Terre (Guadeloupe),namerica,Guadeloupe,15.99714,-61.73214,America/Guadeloupe
+Basseterre (St. Kitts),namerica,Saint Kitts and Nevis,17.2955,-62.72499,America/St_Kitts
+Belmopan,namerica,Belize,17.25376,-88.76401,America/Belize
+Billings,namerica,United States,45.78329,-108.50069,America/Denver
+Bismarck,namerica,United States,46.80833,-100.78374,America/Chicago
+Blanc-Sablon,namerica,Canada,51.426,-57.13225,America/Blanc-Sablon
+Boise,namerica,United States,43.6135,-116.20345,America/Boise
+Boston,namerica,United States,42.35843,-71.05977,America/New_York
+Bridgetown,namerica,Barbados,13.10732,-59.62021,America/Barbados
+Calgary,namerica,Canada,51.05011,-114.08529,America/Edmonton
+Cancún,namerica,Mexico,21.17429,-86.84656,America/Cancun
+Castries,namerica,Saint Lucia,13.9957,-61.00614,America/St_Lucia
+Charleston,namerica,United States,38.34982,-81.63262,America/New_York
+Cheyenne,namerica,United States,41.13998,-104.82025,America/Denver
+Chibougamau,namerica,Canada,49.91684,-74.36586,America/Toronto
+Chicago,namerica,United States,41.85003,-87.65005,America/Chicago
+Columbia,namerica,United States,34.00071,-81.03481,America/New_York
+Columbus,namerica,United States,39.96118,-82.99879,America/New_York
+Concord,namerica,United States,43.20814,-71.53757,America/New_York
+Coral Harbour,namerica,Canada,64.13829,-83.16539,America/Atikokan
+Dallas,namerica,United States,32.78306,-96.80667,America/Chicago
+Denver,namerica,United States,39.73915,-104.9847,America/Denver
+Des Moines,namerica,United States,41.60054,-93.60911,America/Chicago
+Detroit,namerica,United States,42.33143,-83.04575,America/Detroit
+Dover,namerica,United States,39.15817,-75.52437,America/New_York
+Edmonton,namerica,Canada,53.55014,-113.46871,America/Edmonton
+Eureka,namerica,Canada,79.9889,-85.9408,America/Toronto
+Fairbanks,namerica,United States,64.83778,-147.71638,America/Anchorage
+Fort-de-France,namerica,,14.60365,-61.07418,America/Martinique
+George Town,namerica,,19.2866,-81.37436,America/Cayman
+Grise Fiord,namerica,Canada,76.4184,-82.89468,America/Iqaluit
+Guadalajara,namerica,Mexico,20.67738,-103.34749,America/Mexico_City
+Guatemala City,namerica,Guatemala,14.64072,-90.51327,America/Guatemala
+Hagåtña,namerica,Guam,13.47567,144.74886,Pacific/Guam
+Halifax,namerica,Canada,44.64269,-63.57688,America/Halifax
+Hamilton,namerica,Bermuda,32.2949,-64.78303,Atlantic/Bermuda
+Happy Valley-Goose Bay,namerica,Canada,53.3038,-60.32576,America/Goose_Bay
+Hartford,namerica,United States,41.76371,-72.68509,America/New_York
+Havana,namerica,Cuba,23.13302,-82.38304,America/Havana
+Hermosillo,namerica,Mexico,29.08874,-110.96677,America/Hermosillo
+Honolulu,namerica,United States,21.30694,-157.85834,Pacific/Honolulu
+Houston,namerica,United States,29.76328,-95.36327,America/Chicago
+Indianapolis,namerica,United States,39.76838,-86.15804,America/Indiana/Indianapolis
+Inuvik,namerica,Canada,68.36166,-133.72816,America/Inuvik
+Jackson,namerica,United States,32.29876,-90.18481,America/Chicago
+Juneau,namerica,United States,58.30194,-134.41972,America/Juneau
+Kansas City,namerica,United States,39.09973,-94.57857,America/Chicago
+Kingstown,namerica,Saint Vincent and the Grenadines,13.15527,-61.22742,America/St_Vincent
+Knoxville,namerica,United States,35.96064,-83.92074,America/New_York
+Kuujjuaq,namerica,Canada,58.10732,-68.39968,America/Toronto
+Las Vegas,namerica,United States,36.17497,-115.13722,America/Los_Angeles
+Lincoln,namerica,United States,40.8,-96.66696,America/Chicago
+Little Rock,namerica,United States,34.74648,-92.28959,America/Chicago
+Los Angeles,namerica,United States,34.05223,-118.24368,America/Los_Angeles
+Louisville,namerica,United States,38.25424,-85.75941,America/Kentucky/Louisville
+Madison,namerica,United States,43.07305,-89.40123,America/Chicago
+Managua,namerica,Nicaragua,12.13282,-86.2504,America/Managua
+Mary's Harbour,namerica,Canada,52.30554,-55.83698,America/St_Johns
+Mazatlan,namerica,Mexico,23.22163,-106.41885,America/Mazatlan
+Mexicali,namerica,Mexico,32.62781,-115.45446,America/Tijuana
+Mexico City,namerica,Mexico,19.42847,-99.12766,America/Mexico_City
+Miami,namerica,United States,25.77427,-80.19366,America/New_York
+Midland,namerica,United States,31.99735,-102.07791,America/Chicago
+Milwaukee,namerica,United States,43.0389,-87.90647,America/Chicago
+Minneapolis,namerica,United States,44.97997,-93.26384,America/Chicago
+Montgomery,namerica,United States,32.36681,-86.29997,America/Chicago
+Montpelier,namerica,United States,44.26006,-72.57539,America/New_York
+Montréal,namerica,Canada,45.50884,-73.58781,America/Toronto
+Nashville,namerica,United States,36.16589,-86.78444,America/Chicago
+Nassau,namerica,Bahamas,25.05823,-77.34306,America/Nassau
+New Orleans,namerica,United States,29.95465,-90.07507,America/Chicago
+New York,namerica,United States,40.71427,-74.00597,America/New_York
+Newark,namerica,United States,40.73566,-74.17237,America/New_York
+Oklahoma City,namerica,United States,35.46756,-97.51643,America/Chicago
+Orlando,namerica,United States,28.53834,-81.37924,America/New_York
+Ottawa,namerica,Canada,45.41117,-75.69812,America/Toronto
+Panama,namerica,Panama,9.0,-80.0,America/Panama
+Pensacola,namerica,United States,30.42131,-87.21691,America/Chicago
+Philadelphia,namerica,United States,39.95238,-75.16362,America/New_York
+Phoenix,namerica,United States,33.44838,-112.07404,America/Phoenix
+Pond Inlet,namerica,Canada,72.6992,-77.9595,America/Iqaluit
+Port-au-Prince,namerica,Haiti,18.54349,-72.33881,America/Port-au-Prince
+Portland,namerica,United States,45.52345,-122.67621,America/Los_Angeles
+Providence,namerica,United States,41.82399,-71.41283,America/New_York
+Québec,namerica,Canada,46.81228,-71.21454,America/Toronto
+Raleigh,namerica,United States,35.7721,-78.63861,America/New_York
+Rapid City,namerica,United States,44.08054,-103.23101,America/Denver
+Regina,namerica,Canada,50.45008,-104.6178,America/Regina
+Resolute Bay,namerica,Canada,74.71694,-94.96944,America/Resolute
+Richmond,namerica,United States,37.55376,-77.46026,America/New_York
+Roseau,namerica,Dominica,15.30174,-61.38808,America/Dominica
+Sacramento,namerica,United States,38.58157,-121.4944,America/Los_Angeles
+Saint George's,namerica,Grenada,12.05288,-61.75226,America/Grenada
+Saint John (New Brunswick),namerica,Canada,45.27076,-66.05616,America/Moncton
+Saint John's (Antigua),namerica,Antigua and Barbuda,17.12096,-61.84329,America/Antigua
+Saint Paul,namerica,United States,44.94441,-93.09327,America/Chicago
+Salem,namerica,United States,44.9429,-123.0351,America/Los_Angeles
+Salt Lake City,namerica,United States,40.76078,-111.89105,America/Denver
+San Diego,namerica,United States,32.71571,-117.16472,America/Los_Angeles
+San Francisco,namerica,United States,37.77493,-122.41942,America/Los_Angeles
+San Jose (Costa Rica),namerica,Costa Rica,9.93388,-84.08489,America/Costa_Rica
+San Jose (US-CA),namerica,United States,37.33939,-121.89496,America/Los_Angeles
+San Juan,namerica,,18.46633,-66.10572,America/Puerto_Rico
+San Salvador,namerica,El Salvador,13.68935,-89.18718,America/El_Salvador
+Santo Domingo,namerica,Dominican Republic,18.47186,-69.89232,America/Santo_Domingo
+Seattle,namerica,United States,47.60621,-122.33207,America/Los_Angeles
+Sioux Falls,namerica,United States,43.54369,-96.72796,America/Chicago
+St. John's (Newfoundland),namerica,Canada,47.56494,-52.70931,America/St_Johns
+St. Louis,namerica,United States,38.62727,-90.19789,America/Chicago
+Tegucigalpa,namerica,Honduras,14.0818,-87.20681,America/Tegucigalpa
+Tijuana,namerica,Mexico,32.5027,-117.00371,America/Tijuana
+Topeka,namerica,United States,39.04833,-95.67804,America/Chicago
+Toronto,namerica,Canada,43.65333,-79.38389,America/Toronto
+Unalaska,namerica,United States,53.87413,-166.53407,America/Anchorage
+Vancouver,namerica,Canada,49.24966,-123.11934,America/Vancouver
+Veracruz,namerica,Mexico,19.18095,-96.1429,America/Mexico_City
+Wake Island,namerica,U.S. Minor Outlying Islands,19.28002,166.64622,Pacific/Wake
+Washington DC,namerica,United States,38.89511,-77.03637,America/New_York
+Whitehorse,namerica,Canada,60.71611,-135.05376,America/Whitehorse
+Winnipeg,namerica,Canada,49.8844,-97.14704,America/Winnipeg
+Yellowknife,namerica,Canada,62.45411,-114.37248,America/Edmonton
+Ambato,samerica,Ecuador,-1.24908,-78.61675,America/Guayaquil
+Antofagasta,samerica,Chile,-23.65094,-70.39752,America/Santiago
+Arauca,samerica,Colombia,7.08471,-70.75908,America/Bogota
+Arequipa,samerica,Peru,-16.39899,-71.53747,America/Lima
+Artigas,samerica,Uruguay,-30.40431,-56.46926,America/Montevideo
+Asuncion,samerica,Paraguay,-25.28646,-57.647,America/Asuncion
+Balsas,samerica,Brazil,-7.5325,-46.03556,America/Fortaleza
+Barquisimeto,samerica,Venezuela,10.0647,-69.35703,America/Caracas
+Barra do Garças,samerica,Brazil,-15.89,-52.25667,America/Cuiaba
+Barranquilla,samerica,Colombia,10.96854,-74.78132,America/Bogota
+Belém,samerica,Brazil,-1.45583,-48.50444,America/Belem
+Belo Horizonte,samerica,Brazil,-19.92083,-43.93778,America/Sao_Paulo
+Boa Vista,samerica,Brazil,2.81972,-60.67333,America/Boa_Vista
+Bogota,samerica,Colombia,4.60971,-74.08175,America/Bogota
+Brasilia,samerica,Brazil,-15.77972,-47.92972,America/Sao_Paulo
+Bucaramanga,samerica,Colombia,7.125,-73.11895,America/Bogota
+Buenos Aires,samerica,Argentina,-34.61315,-58.37723,America/Argentina/Buenos_Aires
+Cali,samerica,Colombia,3.43054,-76.5199,America/Bogota
+Callao,samerica,Peru,-12.05162,-77.13452,America/Lima
+Campinas,samerica,Brazil,-22.90556,-47.06083,America/Sao_Paulo
+Canelones,samerica,Uruguay,-34.52381,-56.28215,America/Montevideo
+Caracas,samerica,Venezuela,10.48801,-66.87919,America/Caracas
+Carlini Base,samerica,Antarctica,-62.23812,-58.66745,America/Argentina/Buenos_Aires
+Cartagena,samerica,Colombia,10.39817,-75.49328,America/Bogota
+Cayenne,samerica,,4.9381,-52.33455,America/Cayenne
+Chaguanas,samerica,Trinidad and Tobago,10.51667,-61.41667,America/Port_of_Spain
+Chankillo,samerica,Peru,-9.5561,-78.2361,America/Lima
+Ciudad Bolívar,samerica,Venezuela,8.12366,-63.54694,America/Caracas
+Ciudad del Este,samerica,Paraguay,-25.5036,-54.65067,America/Asuncion
+Ciudad Guayana,samerica,Venezuela,8.35122,-62.64102,America/Caracas
+Cobija,samerica,Bolivia,-11.02671,-68.76918,America/La_Paz
+Cochabamba,samerica,Bolivia,-17.38195,-66.15995,America/La_Paz
+Colonia del Sacramento,samerica,Uruguay,-34.46262,-57.83976,America/Montevideo
+Córdoba,samerica,Argentina,-31.40648,-64.18853,America/Argentina/Cordoba
+Criciúma,samerica,Brazil,-28.6775,-49.36972,America/Sao_Paulo
+Cúcuta,samerica,Colombia,7.90745,-72.5049,America/Bogota
+Cuenca,samerica,Ecuador,-2.8953,-78.9963,America/Guayaquil
+Curitiba,samerica,Brazil,-25.42778,-49.27306,America/Sao_Paulo
+Durazno,samerica,Uruguay,-33.38063,-56.52312,America/Montevideo
+Easter Island,samerica,Chile,-27.11667,-109.36667,Pacific/Easter
+Encarnación,samerica,Paraguay,-27.33176,-55.86662,America/Asuncion
+Esmeraldas,samerica,Ecuador,0.9592,-79.65397,America/Guayaquil
+Esperanza Base,samerica,Antarctica,-63.3975,-56.9961,America/Argentina/Buenos_Aires
+Fernando de Noronha,samerica,Brazil,-3.85493,-32.42334,America/Noronha
+Florencia,samerica,Colombia,1.61549,-75.60412,America/Bogota
+Florida,samerica,Uruguay,-34.10032,-56.21477,America/Montevideo
+Fortaleza,samerica,Brazil,-3.71722,-38.54306,America/Fortaleza
+Foz do Iguaçu,samerica,Brazil,-25.54778,-54.58806,America/Sao_Paulo
+Fray Bentos,samerica,Uruguay,-33.11651,-58.31067,America/Montevideo
+Fuerte Olimpo,samerica,Paraguay,-21.04153,-57.87377,America/Asuncion
+Galapagos Islands,samerica,Ecuador,-0.74018,-90.3138,Pacific/Galapagos
+Georgetown,samerica,Guyana,6.80448,-58.15527,America/Guyana
+Goiânia,samerica,Brazil,-16.67861,-49.25389,America/Sao_Paulo
+Gualeguaychú,samerica,Argentina,-33.00777,-58.51836,America/Argentina/Cordoba
+Guarulhos,samerica,Brazil,-23.46278,-46.53333,America/Sao_Paulo
+Guayaquil,samerica,Ecuador,-2.19616,-79.88621,America/Guayaquil
+Gustavia,samerica,,17.895,-62.851,America/St_Barthelemy
+Ibarra,samerica,Ecuador,0.34881,-78.12462,America/Guayaquil
+Imperatriz,samerica,Brazil,-5.52639,-47.49167,America/Fortaleza
+Inírida,samerica,Colombia,3.86528,-67.92389,America/Bogota
+Iquitos,samerica,Peru,-3.74814,-73.2529,America/Lima
+La Paz,samerica,Bolivia,-16.5,-68.15,America/La_Paz
+La Plata,samerica,Argentina,-34.92126,-57.95442,America/Argentina/Buenos_Aires
+Lima,samerica,Peru,-12.04318,-77.02824,America/Lima
+Linden,samerica,Guyana,6.00815,-58.30724,America/Guyana
+Loja,samerica,Ecuador,-3.99313,-79.20422,America/Guayaquil
+Maceió,samerica,Brazil,-9.66583,-35.73528,America/Maceio
+Machu Picchu Pueblo,samerica,Peru,-13.1547,-72.5254,America/Lima
+Maldonado,samerica,Uruguay,-34.89791,-54.95021,America/Montevideo
+Manaus,samerica,Brazil,-3.10194,-60.025,America/Manaus
+Manizales,samerica,Colombia,5.0668,-75.50684,America/Bogota
+Mar del Plata,samerica,Argentina,-38.00042,-57.5562,America/Argentina/Buenos_Aires
+Maracaibo,samerica,Venezuela,10.64232,-71.61089,America/Caracas
+Maracay,samerica,Venezuela,10.24972,-67.59475,America/Caracas
+Marambio Base,samerica,Antarctica,-64.24101,-56.62675,America/Argentina/Buenos_Aires
+Marigot,samerica,,18.06819,-63.08302,America/Marigot
+Medellin,samerica,Colombia,6.245,-75.57151,America/Bogota
+Melo,samerica,Uruguay,-32.3682,-54.16409,America/Montevideo
+Mendoza,samerica,Argentina,-32.88946,-68.84582,America/Argentina/Mendoza
+Mercedes,samerica,Uruguay,-33.2524,-58.03047,America/Montevideo
+Minas,samerica,Uruguay,-34.37589,-55.23771,America/Montevideo
+Mitú,samerica,Colombia,1.25744,-70.23551,America/Bogota
+Montería,samerica,Colombia,8.75081,-75.87823,America/Bogota
+Montevideo,samerica,Uruguay,-34.90328,-56.18816,America/Montevideo
+Natal,samerica,Brazil,-5.795,-35.20944,America/Fortaleza
+Neuquén,samerica,Argentina,-38.95078,-68.0592,America/Argentina/Salta
+New Amsterdam,samerica,Guyana,6.24924,-57.51578,America/Guyana
+Nieuw Nickerie,samerica,Suriname,5.92606,-56.97297,America/Paramaribo
+Niterói,samerica,Brazil,-22.88333,-43.10361,America/Sao_Paulo
+Paramaribo,samerica,Suriname,5.86638,-55.16682,America/Paramaribo
+Paysandú,samerica,Uruguay,-32.3171,-58.08072,America/Montevideo
+Pedro Juan Caballero,samerica,Paraguay,-22.54925,-55.7387,America/Asuncion
+Pereira,samerica,Colombia,4.81428,-75.69488,America/Bogota
+Petrópolis,samerica,Brazil,-22.505,-43.17861,America/Sao_Paulo
+Philipsburg,samerica,Sint Maarten,18.026,-63.04582,America/Lower_Princes
+Pirassununga,samerica,Brazil,-21.99611,-47.42583,America/Sao_Paulo
+Popayán,samerica,Colombia,2.43823,-76.61316,America/Bogota
+Port of Spain,samerica,Trinidad and Tobago,10.66668,-61.51889,America/Port_of_Spain
+Porto Alegre,samerica,Brazil,-30.03283,-51.23019,America/Sao_Paulo
+Porto Velho,samerica,Brazil,-8.76194,-63.90389,America/Porto_Velho
+Portoviejo,samerica,Ecuador,-1.05764,-80.45145,America/Guayaquil
+Punta Arenas,samerica,Chile,-53.16282,-70.90922,America/Punta_Arenas
+Puyo,samerica,Ecuador,-1.49156,-78.00337,America/Guayaquil
+Quito,samerica,Ecuador,-0.22985,-78.52495,America/Guayaquil
+Rawson,samerica,Argentina,-43.30031,-65.10564,America/Argentina/Catamarca
+Recife,samerica,Brazil,-8.05389,-34.88111,America/Recife
+Riberalta,samerica,Bolivia,-11.01026,-66.05257,America/La_Paz
+Rio Branco,samerica,Brazil,-9.97472,-67.81,America/Rio_Branco
+Rio de Janeiro,samerica,Brazil,-22.90642,-43.18223,America/Sao_Paulo
+Rivera,samerica,Uruguay,-30.90534,-55.55076,America/Montevideo
+Rocha,samerica,Uruguay,-34.47995,-54.33064,America/Montevideo
+Rosario,samerica,Argentina,-32.94682,-60.63932,America/Argentina/Cordoba
+Saint-Laurent-du-Maroni,samerica,,5.50153,-54.02916,America/Cayenne
+Salta,samerica,Argentina,-24.80645,-65.41999,America/Argentina/Salta
+Salto,samerica,Uruguay,-31.38811,-57.95983,America/Montevideo
+Salvador,samerica,Brazil,-12.97563,-38.49096,America/Bahia
+San Fernando,samerica,Trinidad and Tobago,10.27969,-61.46835,America/Port_of_Spain
+San Ignacio de Velasco,samerica,Bolivia,-16.37767,-60.96472,America/La_Paz
+San José de Mayo,samerica,Uruguay,-34.33898,-56.71339,America/Montevideo
+Santa Cruz,samerica,Bolivia,-17.78629,-63.18117,America/La_Paz
+Santa Fe,samerica,Argentina,-31.64881,-60.70868,America/Argentina/Cordoba
+Santarém,samerica,Brazil,-2.44306,-54.70833,America/Santarem
+Santiago,samerica,Chile,-33.45694,-70.64827,America/Santiago
+Santos,samerica,Brazil,-23.96083,-46.33361,America/Sao_Paulo
+São Félix do Xingu,samerica,Brazil,-6.64472,-51.995,America/Belem
+São Paulo,samerica,Brazil,-23.5475,-46.63611,America/Sao_Paulo
+Scarborough,samerica,Trinidad and Tobago,11.18229,-60.73525,America/Port_of_Spain
+Sincelejo,samerica,Colombia,9.3045,-75.3905,America/Bogota
+Stanley,samerica,Falkland Islands,-51.69382,-57.85701,Atlantic/Stanley
+Tacuarembó,samerica,Uruguay,-31.71882,-55.97925,America/Montevideo
+Tandil,samerica,Argentina,-37.3287,-59.1369,America/Argentina/Buenos_Aires
+Trinidad,samerica,Uruguay,-33.5165,-56.89957,America/Montevideo
+Trujillo,samerica,Peru,-8.11599,-79.02998,America/Lima
+Tucumán,samerica,Argentina,-26.81601,-65.21051,America/Argentina/Tucuman
+Valencia,samerica,Venezuela,10.16153,-68.00044,America/Caracas
+Valparaíso,samerica,Chile,-33.036,-71.62963,America/Santiago
+Villavicencio,samerica,Colombia,4.13238,-73.62564,America/Bogota
+Viña del Mar,samerica,Chile,-33.02457,-71.55183,America/Santiago
+Vitória,samerica,Brazil,-20.31944,-40.33778,America/Sao_Paulo
+Baghdad,asia,Iraq,33.34058,44.40088,Asia/Baghdad
+Sana,asia,Yemen,15.35452,44.20646,Asia/Aden
+Tehran,asia,Iran,35.69439,51.42151,Asia/Tehran

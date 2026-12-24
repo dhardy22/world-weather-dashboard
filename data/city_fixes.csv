@@ -1,0 +1,58 @@
+city,country,latitude,longitude,timezone
+El Aaiún,Western Sahara,27.1418,-13.18797,Africa/El_Aaiun
+Marion Island (Prince Edward Islands),South Africa,-46.90337,37.75452,Africa/Johannesburg
+Ankara,Türkiye,39.91987,32.85427,Europe/Istanbul
+Istanbul,Türkiye,41.01384,28.94966,Europe/Istanbul
+Aqtobe,Kazakhstan,50.27969,57.20718,Asia/Aqtobe
+Bhubaneshwar,India,20.27241,85.83385,Asia/Kolkata
+Hovd,Mongolia,48.00556,91.64194,Asia/Hovd
+Sri Jayawardenepura Kotte,Sri Lanka,6.88297,79.90708,Asia/Colombo
+Suzhou,China,31.30408,120.59538,Asia/Shanghai
+Verkhoyansk,Russia,67.55387,133.38976,Asia/Vladivostok
+Baker Island,U.S. Minor Outlying Islands,0.1936,-176.4769,Etc/GMT+12
+Bantam,Cocos (Keeling) Islands,-12.11645,96.89497,Indian/Cocos
+Fakaofo,Tokelau,-9.3803,-171.2188,Pacific/Fakaofo
+Gambier Islands,French Polynesia,-23.12322,-134.96858,Pacific/Gambier
+Johnston Atoll,U.S. Minor Outlying Islands,16.7295,-169.5336,Pacific/Honolulu
+Kanton Island,Kiribati,-2.8108,-171.6756,Pacific/Kanton
+Kiritimati,Kiribati,1.8721,-157.4278,Pacific/Kiritimati
+Midway Atoll,U.S. Minor Outlying Islands,28.2072,-177.3735,Pacific/Midway
+Rawaki,Kiribati,-3.7214,-170.7128,Pacific/Kanton
+Salelologa (Savai'i),Samoa,-13.72766,-172.21024,Pacific/Apia
+Vaitape (Bora Bora),French Polynesia,-16.50741,-151.74913,Pacific/Tahiti
+Belushya Guba,Russia,71.54048,52.33338,Europe/Moscow
+Longyearbyen,Svalbard,78.22334,15.64689,Arctic/Longyearbyen
+Alert,Canada,82.50169,-62.34735,America/Toronto
+Basse-Terre (Guadeloupe),Guadeloupe,15.99714,-61.73214,America/Guadeloupe
+Basseterre (St. Kitts),Saint Kitts and Nevis,17.2955,-62.72499,America/St_Kitts
+Bridgetown,Barbados,13.10732,-59.62021,America/Barbados
+Charleston,United States,38.34982,-81.63262,America/New_York
+Concord,United States,43.20814,-71.53757,America/New_York
+Eureka,Canada,79.9889,-85.9408,America/Toronto
+Hagåtña,Guam,13.47567,144.74886,Pacific/Guam
+Hamilton,Bermuda,32.2949,-64.78303,Atlantic/Bermuda
+Roseau,Dominica,15.30174,-61.38808,America/Dominica
+Saint John (New Brunswick),Canada,45.27076,-66.05616,America/Moncton
+Saint John's (Antigua),Antigua and Barbuda,17.12096,-61.84329,America/Antigua
+San Jose (Costa Rica),Costa Rica,9.93388,-84.08489,America/Costa_Rica
+San Jose (US-CA),United States,37.33939,-121.89496,America/Los_Angeles
+St. John's (Newfoundland),Canada,47.56494,-52.70931,America/St_Johns
+Wake Island,U.S. Minor Outlying Islands,19.28002,166.64622,Pacific/Wake
+Washington DC,United States,38.89511,-77.03637,America/New_York
+Carlini Base,Antarctica,-62.23812,-58.66745,America/Argentina/Buenos_Aires
+Chankillo,Peru,-9.5561,-78.2361,America/Lima
+Easter Island,Chile,-27.11667,-109.36667,Pacific/Easter
+Esperanza Base,Antarctica,-63.3975,-56.9961,America/Argentina/Buenos_Aires
+Florida,Uruguay,-34.10032,-56.21477,America/Montevideo
+Galapagos Islands,Ecuador,-0.74018,-90.3138,Pacific/Galapagos
+La Paz,Bolivia,-16.5,-68.15,America/La_Paz
+Machu Picchu Pueblo,Peru,-13.1547,-72.5254,America/Lima
+Marambio Base,Antarctica,-64.24101,-56.62675,America/Argentina/Buenos_Aires
+New Amsterdam,Guyana,6.24924,-57.51578,America/Guyana
+Philipsburg,Sint Maarten,18.026,-63.04582,America/Lower_Princes
+Rawson,Argentina,-43.30031,-65.10564,America/Argentina/Catamarca
+Salto,Uruguay,-31.38811,-57.95983,America/Montevideo
+Santa Cruz,Bolivia,-17.78629,-63.18117,America/La_Paz
+Stanley,Falkland Islands,-51.69382,-57.85701,Atlantic/Stanley
+Trinidad,Uruguay,-33.5165,-56.89957,America/Montevideo
+Tucumán,Argentina,-26.81601,-65.21051,America/Argentina/Tucuman
